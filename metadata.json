@@ -1,0 +1,6 @@
+{
+  "name": "RescueGrid: AI Disaster Response Network",
+  "description": "AI-powered tactical disaster response command center and hyperlocal emergency mesh with explainable triage, spatial deduplication, team dispatch, and predictive shelter logistics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
