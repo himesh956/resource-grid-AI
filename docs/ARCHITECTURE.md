@@ -3,3 +3,4 @@ AI-assisted disaster management and resource coordination platform.
 ## Backend Architecture (server.ts)
 - server.ts: Core API server and routing entry point
 - Incident ingestion and priority triage endpoints
+- Resource allocation and dispatch matching logic
