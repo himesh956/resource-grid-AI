@@ -9,3 +9,4 @@ AI-assisted disaster management and resource coordination platform.
 - Real-time incident dashboard and status overview
 - Emergency resource inventory and tracker panel
 - Volunteer and responder dispatch coordination UI
+- Alert feed and severity filter controls
