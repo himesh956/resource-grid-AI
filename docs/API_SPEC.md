@@ -4,3 +4,4 @@
 - GET /api/incidents: List active incidents by severity
 - PATCH /api/incidents/:id: Update incident resolution status
 ## Resource Endpoints
+- GET /api/resources: Fetch available supplies and units
