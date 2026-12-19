@@ -6,3 +6,4 @@ AI-assisted disaster management and resource coordination platform.
 - Resource allocation and dispatch matching logic
 - AI response assistant integration for emergency guidance
 ## Frontend Architecture (src)
+- Real-time incident dashboard and status overview
