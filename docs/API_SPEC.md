@@ -8,3 +8,4 @@
 - POST /api/resources/allocate: Assign resources to incident
 ## AI Triage Endpoints
 - POST /api/ai/triage: Generate priority score and action plan
+- POST /api/ai/briefing: Summarize active disaster zones
