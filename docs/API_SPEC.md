@@ -6,3 +6,4 @@
 ## Resource Endpoints
 - GET /api/resources: Fetch available supplies and units
 - POST /api/resources/allocate: Assign resources to incident
+## AI Triage Endpoints
